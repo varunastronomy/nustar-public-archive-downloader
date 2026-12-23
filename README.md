@@ -1,6 +1,12 @@
-<p align="center"><img src="assets/banner.svg" alt="NuSTAR Public Archive Downloader cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="NuSTAR Archive Downloader · Query the public observation catalogue and retrieve datasets concurrently.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # NuSTAR Public Archive Downloader
+
+[NuSTAR Public Archive Downloader cover](assets/banner.svg)
 
 [![Quality checks](https://github.com/varunastronomy/nustar-public-archive-downloader/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/nustar-public-archive-downloader/actions/workflows/quality-checks.yml)
 
